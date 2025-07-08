@@ -36,5 +36,37 @@ When I'm on the /products, /products/:id, or /users/:id/products pages:
 I can click "Delete" to permanently remove my product from the site.
 So that I can take down listings I no longer want to offer.
 
+**Create Reviews**
+As a logged-in user, I want to be able to leave a review on a product I’ve purchased or listened to.
+
+When I'm on the /products/:id page:
+
+I can write and submit a review for the product.
+So that I can share my thoughts and help other users decide if they want to buy it.
+
+**Viewing Reviews**
+As a logged-in or logged-out user, I want to be able to view all reviews for a product.
+
+When I'm on the /products/:id page:
+
+I can see a list of all reviews associated with that product.
+So that I can get feedback from the community before purchasing.
+
+**Updating Reviews**
+As a logged-in user, I want to be able to edit reviews that I’ve posted.
+
+When I'm on the /products/:id or /users/:id/reviews pages:
+
+I can click "Edit" to make changes to reviews I’ve submitted.
+So that I can fix mistakes or update my feedback over time.
+
+**Deleting Reviews**
+As a logged-in user, I want to be able to delete reviews that I’ve posted.
+
+When I'm on the /products/:id or /users/:id/reviews pages:
+
+I can click "Delete" to permanently remove my review.
+So that I can retract my feedback if I change my mind.
+
 
 
