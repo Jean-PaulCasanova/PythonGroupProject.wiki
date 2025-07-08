@@ -1,3 +1,6 @@
+MVP List
+XXXXXX, a Bandcamp-inspired ecommerce site, is a platform for artists to sell their music, and for users to browse, wishlist, purchase, and preview music tracks.
+
 1. Products___________________________________________________________________________
    * Users should be able to view all Products.
    * Users should be able to create a Product.
