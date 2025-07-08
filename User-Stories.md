@@ -68,5 +68,60 @@ When I'm on the /products/:id or /users/:id/reviews pages:
 I can click "Delete" to permanently remove my review.
 So that I can retract my feedback if I change my mind.
 
+**Add to Cart**
+As a logged-in user, I want to be able to add products to my shopping cart.
+
+When I'm on the /products or /products/:id page:
+
+I can click an “Add to Cart” button to add the product to my cart.
+So that I can save it for purchase without leaving the product page.
+
+**View Cart**
+As a logged-in user, I want to be able to view my current cart.
+
+When I'm on the /cart page:
+
+I can see a list of all products I’ve added, including titles and prices.
+So that I can review what I’m buying before checkout.
+
+**Remove from Cart**
+As a logged-in user, I want to be able to remove products from my cart.
+
+When I'm on the /cart page:
+
+I can click a “Remove” button next to any item.
+So that I can update my cart if I change my mind about a product.
+
+**Checkout / Complete Transaction**
+As a logged-in user, I want to be able to finalize my purchase by completing a transaction.
+
+When I'm on the /cart or /checkout page:
+
+I can click a “Checkout” button that simulates a successful purchase.
+So that I can complete the buying process and clear my cart.
+
+**Add to Wishlist**
+As a logged-in user, I want to be able to save products to my wishlist.
+
+When I'm on the /products or /products/:id page:
+
+I can click a “Wishlist” or heart icon to save the product.
+So that I can come back to it later when I’m ready to buy.
+
+**View Wishlist**
+As a logged-in user, I want to be able to view all my wishlisted products.
+
+When I'm on the /wishlist page:
+
+I can see a list of all items I’ve saved.
+So that I can browse the music I’ve favorited.
+
+**Remove from Wishlist**
+As a logged-in user, I want to be able to remove products from my wishlist.
+
+When I'm on the /wishlist page:
+
+I can click a “Remove” or unfavorite button.
+So that I can keep my wishlist up to date.
 
 
