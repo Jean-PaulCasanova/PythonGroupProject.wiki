@@ -1,0 +1,1 @@
+[https://dbdiagram.io/d/python_group-67a4102e263d6cf9a0306525](https://dbdiagram.io/d/python_group-67a4102e263d6cf9a0306525)
