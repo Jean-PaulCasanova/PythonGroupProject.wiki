@@ -55,11 +55,11 @@ DELETE /wishlist/:productId
 
 POST /cart/:productId
 
-# /users/:id/products
+# /my-products
 ## My Products page
-Displays a list of all products created by the currently logged-in user. Each product has Edit and Delete buttons.
+This page displays a list of all products created by the currently logged-in user. Each product includes “Edit” and “Delete” buttons. The page is only accessible when logged in.
 
-GET /users/:id/products
+GET /my-products
 
 # /cart
 ## Shopping cart page
