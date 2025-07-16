@@ -13,7 +13,6 @@ Column Name | Data Type | Constraints
 - first_name| string    | not null
 - last_name | string.   | not null
 - profile_image_url
-- is_artist |           | (BOOLEAN)
 - created_at| date      | date
 - updated_at| date      | date
 
@@ -23,12 +22,8 @@ products_________________________________________
 - title     | string    | not null
 - descript. |text area  | not null
 - price.    | decimal   | not null
-- category  | selector  | (album/single/ep)
-- genre     | string    | not null
 - release_date| date.   | date
 - cover_image_url
-- audio_preview_url (for bonus feature)
-- digital_download_url
 - created_at| date      | date
 - updated_at| date      | date
 
