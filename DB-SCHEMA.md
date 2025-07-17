@@ -22,7 +22,6 @@ products_________________________________________
 - title     | string    | not null
 - descript. |text area  | not null
 - price.    | decimal   | not null
-- release_date| date.   | date
 - cover_image_url
 - created_at| date      | date
 - updated_at| date      | date
